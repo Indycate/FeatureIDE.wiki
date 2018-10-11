@@ -13,6 +13,7 @@ under construction
 		<th>Feature Models</th>
 		<th>FOSD</th>
 		<th>Feature-Oriented Programming</th>
+        <th>Layout Information</th>
 	</tr>
 	<tr>
 		<td width="160px">
