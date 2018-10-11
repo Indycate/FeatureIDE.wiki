@@ -14,6 +14,7 @@ FeatureIDE is an Eclipse-based IDE that supports all phases of feature-oriented 
    * [Feature Models](https://github.com/FeatureIDE/FeatureIDE/wiki/Background-Feature-Models)
    * [FOSD](https://github.com/FeatureIDE/FeatureIDE/wiki/Background-FOSD)
    * [Feature-Oriented Programming](https://github.com/FeatureIDE/FeatureIDE/wiki/Background-FOP)
+   * [Layout Information](https://github.com/Indycate/FeatureIDE/wiki/Background-Layout-Information)
 * [FeatureIDE Installation and Update](https://github.com/FeatureIDE/FeatureIDE/wiki/FeatureIDE-Installation-and-Update)
 * [FeatureIDE Overview](https://github.com/FeatureIDE/FeatureIDE/wiki/FeatureIDE-Overview)
     * [Plugin List](https://github.com/FeatureIDE/FeatureIDE/wiki/Plugin-List)
