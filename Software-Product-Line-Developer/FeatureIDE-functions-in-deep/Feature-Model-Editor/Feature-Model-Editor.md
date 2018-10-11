@@ -42,7 +42,7 @@
     * The outline shows the diagram as a tree list. It has the capability to synchronize the visible elements with the feature diagram page. It also shows the constraints.  
 4. **Tool bar**  
     * <img align="center" alt="feature_model_toolbar" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/Tool bar/Tool bar.png">
-    * Possibility to search features via regular expressions. After tipping in search term and pressing “Enter” the searched feature will be selected.  
+    * “Search bar” is a possibility to search features via regular expressions. After tipping in search term and pressing “Enter” the searched feature will be selected.  
         * <img align="center" alt="feature_model_Searchbar" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/Tool bar/Search bar.png">
 
     * “Collapse All” collapses every feature in the diagram. “Expand All” expands every feature in the diagram. “Adjust Model to Editor Size” resizes the diagram to window size by collapsing or expanding the features.  
