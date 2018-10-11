@@ -4,7 +4,7 @@
 <!-- Introduction -->
 
 <!-- Content -->
-<img align="center" alt="feature_model_editor" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/FeatureModelEditor.png">
+<img align="center" alt="feature_model_editor" src="../Assets/FeatureModelEditor/FeatureModelEditor.png">
 
 1. **Feature Diagram**  
     Shows the project feature diagram.  
@@ -42,16 +42,16 @@
     * The outline shows the diagram as a tree list. It has the capability to synchronize the visible elements with the feature diagram page. It also shows the constraints.  
 4. **Toolbar**  
     * The "Toolbar" is located in the upper right. It provides useful features.
-        * <img align="center" alt="feature_model_toolbar" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/Tool bar/Tool bar.png">
+        * <img align="center" alt="feature_model_toolbar" src="../Assets/FeatureModelEditor/Tool bar/Tool bar.png">
     * “Searchbar” is a possibility to search features via regular expressions. After tipping in a search term and pressing “Enter” the searched feature will be selected.  
-        * <img align="center" alt="feature_model_Searchbar" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/Tool bar/Search bar.png">
+        * <img align="center" alt="feature_model_Searchbar" src="../Assets/FeatureModelEditor/Tool bar/Search bar.png">
 
     * “Collapse All” collapses every feature in the diagram. “Expand All” expands every feature in the diagram. “Adjust Model to Editor Size” resizes the diagram to window size by collapsing or expanding the features.  
-        * <img align="center" alt="feature_model_CollapseExpandbar" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/Tool bar/CollapseExpand bar.png">
+        * <img align="center" alt="feature_model_CollapseExpandbar" src="../Assets/FeatureModelEditor/Tool bar/CollapseExpand bar.png">
     * “Set layout” opens the context menu to change the layout of the diagram.  
-        * <img align="center" alt="feature_model_SetLayoutbar" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/Tool bar/Set Layout bar.png">
+        * <img align="center" alt="feature_model_SetLayoutbar" src="../Assets/FeatureModelEditor/Tool bar/Set Layout bar.png">
     * “Set calculation” opens the context menu to change the calculation of the diagram.  
-        * <img align="center" alt="feature_model_SetCalculationbar" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/Tool bar/Set Calculation bar.png">
+        * <img align="center" alt="feature_model_SetCalculationbar" src="../Assets/FeatureModelEditor/Tool bar/Set Calculation bar.png">
 For additional information refer to the corresponding pages under the quick navigation tab.  
 <!-- Quick-Navigation-Table -->
 ### Quick Navigation:
