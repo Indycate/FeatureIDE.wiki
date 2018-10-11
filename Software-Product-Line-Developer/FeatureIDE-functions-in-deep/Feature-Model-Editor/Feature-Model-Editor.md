@@ -40,9 +40,10 @@
     * The feature model editor also offers a feature order and a source page. The feature order shows the order of the features when a specific composer is selected. Otherwise the feature order page is blank. The Source page displays the source of the model.xml.  
 3. **FeatureIDE Outline**  
     * The outline shows the diagram as a tree list. It has the capability to synchronize the visible elements with the feature diagram page. It also shows the constraints.  
-4. **Tool bar**  
-    * <img align="center" alt="feature_model_toolbar" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/Tool bar/Tool bar.png">
-    * “Search bar” is a possibility to search features via regular expressions. After tipping in a search term and pressing “Enter” the searched feature will be selected.  
+4. **Toolbar**  
+    * The "Toolbar" is located in the upper right. It provides useful features.
+        * <img align="center" alt="feature_model_toolbar" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/Tool bar/Tool bar.png">
+    * “Searchbar” is a possibility to search features via regular expressions. After tipping in a search term and pressing “Enter” the searched feature will be selected.  
         * <img align="center" alt="feature_model_Searchbar" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/Tool bar/Search bar.png">
 
     * “Collapse All” collapses every feature in the diagram. “Expand All” expands every feature in the diagram. “Adjust Model to Editor Size” resizes the diagram to window size by collapsing or expanding the features.  
