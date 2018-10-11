@@ -42,25 +42,15 @@
    The outline shows the diagram as a tree list. It has the capability to synchronize the visible elements with the feature diagram page. It also shows the constraints.  
 4. **Tool bar**  
 <img align="center" alt="feature_model_toolbar" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/Tool bar/Tool bar.png">
-
-    Possibility to search features via regular expressions. After tipping in search term and pressing “Enter” the searched feature will be selected.  
-
+   Possibility to search features via regular expressions. After tipping in search term and pressing “Enter” the searched feature will be selected.  
 <img align="center" alt="feature_model_Searchbar" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/Tool bar/Search bar.png">
-
-    “Collapse All” collapses every feature in the diagram. “Expand All” expands every feature in the diagram. “Adjust Model to Editor Size” resize the diagram to the window size by collapsing or expanding the features.  
-
+   “Collapse All” collapses every feature in the diagram. “Expand All” expands every feature in the diagram. “Adjust Model to Editor Size” resize the diagram to the window size by collapsing or expanding the features.  
 <img align="center" alt="feature_model_CollapseExpandbar" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/Tool bar/CollapseExpand bar.png">
-
-    “Set layout” opens the context menu to change the layout of the diagram.  
-
+   “Set layout” opens the context menu to change the layout of the diagram.  
 <img align="center" alt="feature_model_SetLayoutbar" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/Tool bar/Set Layout bar.png">
-
-    “Set calculation” opens the context menu to change the calculation of the diagram.  
-
+   “Set calculation” opens the context menu to change the calculation of the diagram.  
 <img align="center" alt="feature_model_SetCalculationbar" src="https://github.com/FeatureIDE/FeatureIDE/wiki/Assets/FeatureModelEditor/Tool bar/Set Calculation bar.png">
-
 For additional information refer to the corresponding pages under the quick navigation tab.  
-
 <!-- Quick-Navigation-Table -->
 ### Quick Navigation:
 <table>
