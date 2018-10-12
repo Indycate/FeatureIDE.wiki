@@ -49,7 +49,7 @@
         * ![Alt-Text](./Assets/FeatureModelEditor/Tool%20bar/CollapseExpand%20bar.png)
     * “Set layout” opens the context menu to change the layout of the diagram.  
         * ![Alt-Text](./Assets/FeatureModelEditor/Tool%20bar/Set%20Layout%20bar.png)
-    * “Set calculation” opens the context menu to change the calculation of the diagram. For example, these calculations detect redundant cross-tree constraints. Which is by default set to "Automatic Calculations". However, with featuremodels with more than 1000 features, we recommend to run these checks o demand and not after every change in the feature diagram.
+    * “Set calculation” opens the context menu to change the calculation of the diagram. For example, these calculations detect redundant cross-tree constraints. This is by default set to "Automatic Calculations", which executes after every change to the feature model. However, for feature models with more than 1000 features we recommend to run these checks on demand and not after every change in the feature diagram.
         * ![Alt-Text](./Assets/FeatureModelEditor/Tool%20bar/Set%20Calculation%20bar.png)
 For additional information refer to the corresponding pages under the quick navigation tab.  
 <!-- Quick-Navigation-Table -->
