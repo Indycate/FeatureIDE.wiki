@@ -44,13 +44,13 @@
     * The "Toolbar" is located in the upper right. It provides useful features.
         * ![Alt-Text](./Assets/FeatureModelEditor/Tool%20bar/Tool%20bar.png)
     * “Searchbar” is a possibility to search features via regular expressions. After tipping in a search term and pressing “Enter” the searched feature will be selected.  
-        * ![Alt-Text](./Assets/FeatureModelEditor/Tool-bar/Search-bar.png)
+        * ![Alt-Text](./Assets/FeatureModelEditor/Tool%20bar/Search%20bar.png)
     * “Collapse All” collapses every feature in the diagram. “Expand All” expands every feature in the diagram. “Adjust Model to Editor Size” resizes the diagram to window size by collapsing or expanding the features.  
-        * ![Alt-Text](./Assets/FeatureModelEditor/Toolbar/CollapseExpandbar.png)
+        * ![Alt-Text](./Assets/FeatureModelEditor/Tool%20bar/CollapseExpand%20bar.png)
     * “Set layout” opens the context menu to change the layout of the diagram.  
-        * ![Alt-Text](./Assets/FeatureModelEditor/Tool bar/Set Layout bar.png)
+        * ![Alt-Text](./Assets/FeatureModelEditor/Tool%20bar/Set%20Layout%20bar.png)
     * “Set calculation” opens the context menu to change the calculation of the diagram.  
-        * ![Alt-Text](./Assets/FeatureModelEditor/Tool bar/Set Calculation bar.png)
+        * ![Alt-Text](./Assets/FeatureModelEditor/Tool%20bar/Set%20Calculation%20bar.png)
 For additional information refer to the corresponding pages under the quick navigation tab.  
 <!-- Quick-Navigation-Table -->
 ### Quick Navigation:
