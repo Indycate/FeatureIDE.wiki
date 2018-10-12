@@ -42,7 +42,7 @@
     * The outline shows the diagram as a tree list. It has the capability to synchronize the visible elements with the feature diagram page. It also shows the constraints.  
 4. **Toolbar**  
     * The "Toolbar" is located in the upper right. It provides useful features.
-        * ![Alt-Text](./Assets/FeatureModelEditor/Tool_bar/Tool_bar.png)
+        * ![Alt-Text](./Assets/FeatureModelEditor/Tool%20bar/Tool%20bar.png)
     * “Searchbar” is a possibility to search features via regular expressions. After tipping in a search term and pressing “Enter” the searched feature will be selected.  
         * ![Alt-Text](./Assets/FeatureModelEditor/Tool-bar/Search-bar.png)
     * “Collapse All” collapses every feature in the diagram. “Expand All” expands every feature in the diagram. “Adjust Model to Editor Size” resizes the diagram to window size by collapsing or expanding the features.  
