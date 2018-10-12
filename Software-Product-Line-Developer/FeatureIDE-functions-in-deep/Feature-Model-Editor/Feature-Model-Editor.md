@@ -4,8 +4,7 @@
 <!-- Introduction -->
 
 <!-- Content -->
-![Alt-Text](Assets/FeatureModelEditor/FeatureModelEditor.png)
-[comment]: <> (<img align="center" alt="feature_model_editor" src="./Assets/FeatureModelEditor/FeatureModelEditor.png">)
+![Alt-Text](./Assets/FeatureModelEditor/FeatureModelEditor.png)
 
 1. **Feature Diagram**  
     Shows the project feature diagram.  
